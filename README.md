@@ -236,7 +236,6 @@ Some of the tools may be specifically designed for red teaming, while others are
             <li><b><a href="#adfspoof">ADFSpoof</a></b><i> Forge AD FS security tokens</i></li>
             <li><b><a href="#kerbrute">kerbrute</a></b><i> A tool to perform Kerberos pre-auth bruteforcing</i></li>
             <li><b><a href="#coercer">Coercer</a></b><i> Coerce a Windows server to authenticate</i></li>
-            <li><b><a href="#wmiops">WMIOps</a></b><i> WMI remote commands</i></li>
         </ul>
     </ul>
 </details>
@@ -278,7 +277,7 @@ Some of the tools may be specifically designed for red teaming, while others are
             <li><b><a href="#pyexfil">PyExfil</a></b><i> Data exfiltration PoC</i></li>
             <li><b><a href="#powershell-rat">Powershell RAT</a></b><i> Python based backdoor</i></li>
             <li><b><a href="#gd-thief">GD-Thief</a></b><i> Google drive exfiltration</i></li>
-            <li><b><a href="#goshs">goshs</a></b><i> Single-binary multi-protocol server for file transfer and exfiltration </i>
+            <li><b><a href="#goshs">goshs</a></b><i> Single-binary multi-protocol server for file transfer and exfiltration </i></li>
         </ul>
     </ul>
 </details>
