@@ -50,7 +50,7 @@ Some of the tools may be specifically designed for red teaming, while others are
 </details>
 
 <details open>
-    <summary><b>Reconnaissance</b> 24 tools</summary>
+    <summary><b>Reconnaissance</b> 25 tools</summary>
     <ul>
         <ul>
             <li><b><a href="#spiderfoot">spiderfoot</a></b><i> Automated OSINT and attack surface mapping</i></li>
@@ -77,6 +77,7 @@ Some of the tools may be specifically designed for red teaming, while others are
             <li><b><a href="#metabigor">Metabigor</a></b><i> OSINT tool without API</i></li>
             <li><b><a href="#gitrob">Gitrob</a></b><i> GitHub sensitive information scanner</i></li>
             <li><b><a href="#gowitness">gowitness</a></b><i> Web screenshot utility using Chrome Headless</i></li>
+            <li><b><a href="#maxx-and-maxx-gui">Maxx / Maxx-GUI</a></b><i> Network scanner with service fingerprinting and credential auditing, plus a Wails GUI</i></li>
         </ul>
     </ul>
 </details>
@@ -1202,6 +1203,24 @@ Full usage information can be found [here](https://github.com/sensepost/gowitnes
 ![image](https://user-images.githubusercontent.com/100603074/212204666-d7dcac1b-0f1a-46b8-8938-d2e122c1436c.png)
 
 *Image used from https://github.com/sensepost/gowitness*
+
+### [🔙](#tool-list)[Maxx](https://github.com/dusbot/maxx) and [Maxx-GUI](https://github.com/dusbot/maxx-gui)
+
+Maxx is a modular network scanner written in Go that combines TCP port scanning and service/OS fingerprinting with credential auditing (brute-force and dictionary attacks) across many protocols. Maxx-GUI is a Wails-based desktop front end that currently exposes the credential-auditing module.
+
+**Install:**
+
+Download the latest Maxx release from [here](https://github.com/dusbot/maxx/releases), and the latest Maxx-GUI release from [here](https://github.com/dusbot/maxx-gui/releases).
+
+**Usage:**
+
+```bash
+# Port scan with service fingerprinting
+maxx -t 192.168.1.0/24 -p 22,80,8000-9000 -s
+
+# Credential audit
+maxx crack -t 192.168.1.10:22 -u root,admin -p password,123456
+```
 
 Resource Development
 ====================
