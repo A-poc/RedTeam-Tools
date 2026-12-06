@@ -4793,3 +4793,7 @@ Try the online demo at [https://keytap.ggerganov.com/](https://keytap.ggerganov.
 ![image](https://user-images.githubusercontent.com/100603074/229649861-728e7ebb-ddb9-4347-9934-dd077d12bb41.png)
 
 *Image used from https://github.com/ggerganov/kbd-audio*
+
+### [MITRE CVE AWG Records MCP](https://www.mcpstamp.com/free-servers/mitre-cve-awg-records-mcp/)
+
+Free zero-auth Model Context Protocol server for pulling official MITRE CVE records, descriptions, and affected product data directly from AI coding and security assistants.
