@@ -1,0 +1,97 @@
+{
+  "owner": "A-poc",
+  "recent": 5,
+  "categories": [
+    {
+      "name": "Red Team Tips",
+      "slug": "red-team-tips",
+      "unit": "tips",
+      "intro": "*Learn from Red Teamers with a collection of Red Teaming Tips. These tips cover a range of tactics, tools, and methodologies to improve your red teaming abilities.*",
+      "form": false
+    },
+    {
+      "name": "Reconnaissance",
+      "slug": "reconnaissance",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Resource Development",
+      "slug": "resource-development",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Initial Access",
+      "slug": "initial-access",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Execution",
+      "slug": "execution",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Persistence",
+      "slug": "persistence",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Privilege Escalation",
+      "slug": "privilege-escalation",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Defense Evasion",
+      "slug": "defense-evasion",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Credential Access",
+      "slug": "credential-access",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Discovery",
+      "slug": "discovery",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Lateral Movement",
+      "slug": "lateral-movement",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Collection",
+      "slug": "collection",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Command and Control",
+      "slug": "command-and-control",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Exfiltration",
+      "slug": "exfiltration",
+      "unit": "tools",
+      "intro": ""
+    },
+    {
+      "name": "Impact",
+      "slug": "impact",
+      "unit": "tools",
+      "intro": ""
+    }
+  ]
+}

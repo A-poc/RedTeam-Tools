@@ -1,0 +1,35 @@
+name: Tool suggestion
+on:
+  issues:
+    types: [opened, edited, reopened, labeled]
+permissions: {}
+concurrency:
+  group: suggestion-${{ github.event.issue.number }}-${{ github.event.action == 'labeled' && github.event.label.name || 'preview' }}
+jobs:
+  preview:
+    if: github.repository_owner == 'A-poc' && github.event.action != 'labeled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 scripts/suggestion.py preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+  accept:
+    if: github.repository_owner == 'A-poc' && github.event.action == 'labeled' && github.event.label.name == 'accepted' && github.event.sender.login == github.repository_owner && github.triggering_actor == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 scripts/suggestion.py accept
+        env:
+          GH_TOKEN: ${{ github.token }}

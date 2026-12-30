@@ -1,0 +1,112 @@
+name: Add a tool
+description: Know a good tool? Suggest it here.
+title: "[Tool] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a tool! Have a quick read of [what makes a good submission](../blob/main/CONTRIBUTING.md) first.
+
+        A bot will reply with a preview. If something looks off, just edit your issue and it will update.
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+      placeholder: spiderfoot
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: Usually the GitHub page.
+      placeholder: https://github.com/smicallef/spiderfoot
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - "Reconnaissance"
+        - "Resource Development"
+        - "Initial Access"
+        - "Execution"
+        - "Persistence"
+        - "Privilege Escalation"
+        - "Defense Evasion"
+        - "Credential Access"
+        - "Discovery"
+        - "Lateral Movement"
+        - "Collection"
+        - "Command and Control"
+        - "Exfiltration"
+        - "Impact"
+    validations:
+      required: true
+  - type: input
+    id: tagline
+    attributes:
+      label: One-line summary
+      description: A few words on what it does, 80 characters max.
+      placeholder: Automated OSINT and attack surface mapping
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What does it do? Two to four sentences is plenty.
+    validations:
+      required: true
+  - type: textarea
+    id: install
+    attributes:
+      label: Install commands
+      description: Just the commands. Leave this empty if there's nothing to install.
+      render: bash
+  - type: textarea
+    id: usage
+    attributes:
+      label: Usage commands
+      description: One to three commands you've used yourself.
+      render: bash
+  - type: upload
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Show the tool running.
+    validations:
+      required: true
+      accept: ".png,.jpg,.jpeg,.gif,.webp"
+  - type: input
+    id: image_source
+    attributes:
+      label: Screenshot source
+      description: Where did you get it? Leave this empty if you took it yourself.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong here?
+      description: What have you used it for, and what do you like about it? This won't go on the list.
+    validations:
+      required: true
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: Is this your tool?
+      options:
+        - "No"
+        - "Yes, I made it or work on it"
+    validations:
+      required: true
+  - type: dropdown
+    id: credit
+    attributes:
+      label: Contributor credit
+      description: Adds "Added by @you" under the tool.
+      options:
+        - "Yes, credit me"
+        - "No, leave my name off"
+    validations:
+      required: true

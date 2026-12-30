@@ -1,0 +1,31 @@
+name: Build README
+on:
+  push:
+    branches: [main]
+    paths: ['tools/**', 'layout/**', 'list.json', 'scripts/listkit.py', 'README.md']
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: build-readme
+jobs:
+  build:
+    if: github.repository_owner == 'A-poc'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0 # "Recently added" follows the order tools were merged in
+      - run: python3 scripts/listkit.py build
+      - name: Save the result
+        run: |
+          git add README.md layout/recent.txt .github/ISSUE_TEMPLATE/add-tool.yml
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Rebuild README'
+          git pull --rebase origin main
+          git push origin HEAD:main

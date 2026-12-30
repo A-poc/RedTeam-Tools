@@ -10,6 +10,10 @@ Some of the tools may be specifically designed for red teaming, while others are
 
 > 🔗 If you are a Blue Teamer, check out [BlueTeam-Tools](https://github.com/A-poc/BlueTeam-Tools)
 
+> 🆕 Recently added: [goshs](#goshs) · [spiderfoot](#spiderfoot) · [remoteInjector](#remoteinjector) · [CredMaster](#credmaster) · [Crassus](#crassus)
+
+> ➕ Know a good tool? [Suggest it here](../../issues/new?template=add-tool.yml)
+
 > **Warning** 
 > 
 > *The materials in this repository are for informational and educational purposes only. They are not intended for use in any illegal activities.*
@@ -26,8 +30,8 @@ Some of the tools may be specifically designed for red teaming, while others are
     <summary><b>Red Team Tips</b> 19 tips</summary>
     <ul>
         <ul>
-        	<li><b><a href="#improved-html-smuggling-with-mouse-move-eventlistener">Improved HTML smuggling with mouse move eventlistener</a></b><i> @pr0xylife</i></li>
-        	<li><b><a href="#google-translate-for-phishing">Google translate for phishing</a></b><i> @malmoeb</i></li>
+            <li><b><a href="#improved-html-smuggling-with-mouse-move-eventlistener">Improved HTML smuggling with mouse move eventlistener</a></b><i> @pr0xylife</i></li>
+            <li><b><a href="#google-translate-for-phishing">Google translate for phishing</a></b><i> @malmoeb</i></li>
             <li><b><a href="#hiding-the-local-admin-account">Hiding the local admin account</a></b><i> @Alh4zr3d</i></li>
             <li><b><a href="#cripple-windows-defender-by-deleting-signatures">Cripple windows defender by deleting signatures</a></b><i> @Alh4zr3d</i></li>
             <li><b><a href="#enable-multiple-rdp-sessions-per-user">Enable multiple RDP sessions per user</a></b><i> @Alh4zr3d</i></li>
@@ -46,11 +50,11 @@ Some of the tools may be specifically designed for red teaming, while others are
             <li><b><a href="#check-smb-firewall-rules-with-responder">Check SMB firewall rules with Responder</a></b><i> @malmoeb</i></li>
             <li><b><a href="#disable-av-with-sysinternals-pssuspend">Disable AV with SysInternals PsSuspend</a></b><i> @0gtweet</i></li>
         </ul>
-    </ul>        
+    </ul>
 </details>
 
 <details open>
-    <summary><b>Reconnaissance</b> 24 tools</summary>
+    <summary><b>Reconnaissance</b> 22 tools</summary>
     <ul>
         <ul>
             <li><b><a href="#spiderfoot">spiderfoot</a></b><i> Automated OSINT and attack surface mapping</i></li>
@@ -66,8 +70,6 @@ Some of the tools may be specifically designed for red teaming, while others are
             <li><b><a href="#cloudbrute">CloudBrute</a></b><i> Cloud infrastructure brute force</i></li>
             <li><b><a href="#dnsrecon">dnsrecon</a></b><i> Enumerate DNS records</i></li>
             <li><b><a href="#shodanio">Shodan.io</a></b><i> Public facing system knowledge base</i></li>
-            <li><b><a href="#aort">AORT (All in One Recon Tool)</a></b><i> Subdomain enumeration</i></li>
-            <li><b><a href="#spoofcheck">spoofcheck</a></b><i> SPF/DMARC record checker</i></li>
             <li><b><a href="#awsbucketdump">AWSBucketDump</a></b><i> S3 bucket enumeration</i></li>
             <li><b><a href="#githarvester">GitHarvester</a></b><i> GitHub credential searcher</i></li>
             <li><b><a href="#trufflehog">truffleHog</a></b><i> GitHub credential scanner</i></li>
@@ -90,7 +92,7 @@ Some of the tools may be specifically designed for red teaming, while others are
             <li><b><a href="#msfvenom">msfvenom</a></b><i> Payload creation</i></li>
             <li><b><a href="#shellter">Shellter</a></b><i> Dynamic shellcode injection tool</i></li>
             <li><b><a href="#freeze">Freeze</a></b><i> Payload creation (circumventing EDR)</i></li>
-            <li><b><a href="#wordsteal">WordSteal</a></b><i> Steal NTML hashes with Microsoft Word</i></li>
+            <li><b><a href="#wordsteal">WordSteal</a></b><i> Steal NTLM hashes with Microsoft Word</i></li>
             <li><b><a href="#ntapi-undocumented-functions">NTAPI Undocumented Functions</a></b><i> Windows NT Kernel, Native API and drivers</i></li>
             <li><b><a href="#kernel-callback-functions">Kernel Callback Functions</a></b><i> Undocumented Windows APIs</i></li>
             <li><b><a href="#offensivevba">OffensiveVBA</a></b><i> Office macro code execution and evasion techniques</i></li>
@@ -165,7 +167,7 @@ Some of the tools may be specifically designed for red teaming, while others are
             <li><b><a href="#sherlock">Sherlock</a></b><i> PowerShell privilege escalation tool</i></li>
             <li><b><a href="#watson">Watson</a></b><i> Windows privilege escalation tool</i></li>
             <li><b><a href="#impulsivedllhijack">ImpulsiveDLLHijack</a></b><i> DLL Hijack tool</i></li>
-            <li><b><a href="#adfsdump">ADFSDump</a></b><i> AD FS dump tool</i></li> 
+            <li><b><a href="#adfsdump">ADFSDump</a></b><i> AD FS dump tool</i></li>
             <li><b><a href="#beroot">BeRoot</a></b><i> Multi OS Privilege Escalation Project</i></li>
         </ul>
     </ul>
@@ -176,7 +178,7 @@ Some of the tools may be specifically designed for red teaming, while others are
     <ul>
         <ul>
             <li><b><a href="#invoke-obfuscation">Invoke-Obfuscation</a></b><i> Script obfuscator</i></li>
-	        <li><b><a href="#veil">Veil</a></b><i> Metasploit payload obfuscator</i></li>
+            <li><b><a href="#veil">Veil</a></b><i> Metasploit payload obfuscator</i></li>
             <li><b><a href="#sharpblock">SharpBlock</a></b><i> EDR bypass via entry point execution prevention</i></li>
             <li><b><a href="#alcatraz">Alcatraz</a></b><i> GUI x64 binary obfuscator</i></li>
             <li><b><a href="#mangle">Mangle</a></b><i> Compiled executable manipulation</i></li>
@@ -195,10 +197,10 @@ Some of the tools may be specifically designed for red teaming, while others are
             <li><b><a href="#lazagne">LaZagne</a></b><i> Local password extractor</i></li>
             <li><b><a href="#hashcat">hashcat</a></b><i> Password hash cracking</i></li>
             <li><b><a href="#john-the-ripper">John the Ripper</a></b><i> Password hash cracking</i></li>
-	        <li><b><a href="#scomdecrypt">SCOMDecrypt</a></b><i> SCOM Credential Decryption Tool</i></li>
-	        <li><b><a href="#nanodump">nanodump</a></b><i> LSASS process minidump creation</i></li>
-	        <li><b><a href="#eviltree">eviltree</a></b><i> Tree remake for credential discovery</i></li>
-	        <li><b><a href="#seeyoucm-thief">SeeYouCM-Thief</a></b><i> Cisco phone systems configuration file parsing</i></li>
+            <li><b><a href="#scomdecrypt">SCOMDecrypt</a></b><i> SCOM Credential Decryption Tool</i></li>
+            <li><b><a href="#nanodump">nanodump</a></b><i> LSASS process minidump creation</i></li>
+            <li><b><a href="#eviltree">eviltree</a></b><i> Tree remake for credential discovery</i></li>
+            <li><b><a href="#seeyoucm-thief">SeeYouCM-Thief</a></b><i> Cisco phone systems configuration file parsing</i></li>
             <li><b><a href="#mailsniper">MailSniper</a></b><i> Microsoft Exchange Mail Searcher</i></li>
             <li><b><a href="#sharpchromium">SharpChromium</a></b><i> Cookie, history and saved login chromium extractor</i></li>
             <li><b><a href="#dploot">dploot</a></b><i> DPAPI looting remotely in Python</i></li>
@@ -207,21 +209,22 @@ Some of the tools may be specifically designed for red teaming, while others are
 </details>
 
 <details open>
-    <summary><b>Discovery</b> 6 tools</summary>
+    <summary><b>Discovery</b> 7 tools</summary>
     <ul>
         <ul>
             <li><b><a href="#pcredz">PCredz</a></b><i> Credential discovery PCAP/live interface</i></li>
             <li><b><a href="#pingcastle">PingCastle</a></b><i> Active directory assessor</i></li>
-    	    <li><b><a href="#seatbelt">Seatbelt</a></b><i> Local vulnerability scanner</i></li>
-    	    <li><b><a href="#adrecon">ADRecon</a></b><i> Active directory recon</i></li>
-    	    <li><b><a href="#adidnsdump">adidnsdump</a></b><i> Active Directory Integrated DNS dumping</i></li>
-    	    <li><b><a href="#scavenger">scavenger</a></b><i> Scanning tool for scavenging systems</i></li>
+            <li><b><a href="#seatbelt">Seatbelt</a></b><i> Local vulnerability scanner</i></li>
+            <li><b><a href="#adrecon">ADRecon</a></b><i> Active directory recon</i></li>
+            <li><b><a href="#adidnsdump">adidnsdump</a></b><i> Active Directory Integrated DNS dumping</i></li>
+            <li><b><a href="#kerbrute">kerbrute</a></b><i> A tool to perform Kerberos pre-auth bruteforcing</i></li>
+            <li><b><a href="#scavenger">scavenger</a></b><i> Scanning tool for scavenging systems</i></li>
         </ul>
     </ul>
 </details>
 
 <details open>
-    <summary><b>Lateral Movement</b> 12 tools</summary>
+    <summary><b>Lateral Movement</b> 11 tools</summary>
     <ul>
         <ul>
             <li><b><a href="#crackmapexec">crackmapexec</a></b><i> Windows/Active directory lateral movement toolkit</i></li>
@@ -234,9 +237,7 @@ Some of the tools may be specifically designed for red teaming, while others are
             <li><b><a href="#forwarding-ports">Forwarding Ports</a></b><i> Local port forward command</i></li>
             <li><b><a href="#jenkins-reverse-shell">Jenkins reverse shell</a></b><i> Jenkins shell command</i></li>
             <li><b><a href="#adfspoof">ADFSpoof</a></b><i> Forge AD FS security tokens</i></li>
-            <li><b><a href="#kerbrute">kerbrute</a></b><i> A tool to perform Kerberos pre-auth bruteforcing</i></li>
             <li><b><a href="#coercer">Coercer</a></b><i> Coerce a Windows server to authenticate</i></li>
-            <li><b><a href="#wmiops">WMIOps</a></b><i> WMI remote commands</i></li>
         </ul>
     </ul>
 </details>
@@ -258,11 +259,11 @@ Some of the tools may be specifically designed for red teaming, while others are
         <ul>
             <li><b><a href="#living-off-trusted-sites-project">Living Off Trusted Sites Project</a></b><i> Leverage legitimate domains for your C2</i></li>
             <li><b><a href="#havoc">Havoc</a></b><i> Command and control framework</i></li>
-    	    <li><b><a href="#covenant">Covenant</a></b><i> Command and control framework (.NET)</i></li>
-    	    <li><b><a href="#merlin">Merlin</a></b><i> Command and control framework (Golang)</i></li>
-    	    <li><b><a href="#metasploit-framework">Metasploit Framework</a></b><i> Command and control framework (Ruby)</i></li>
-    	    <li><b><a href="#pupy">Pupy</a></b><i> Command and control framework (Python)</i></li>
-    	    <li><b><a href="#brute-ratel">Brute Ratel</a></b><i> Command and control framework ($$$)</i></li>
+            <li><b><a href="#covenant">Covenant</a></b><i> Command and control framework (.NET)</i></li>
+            <li><b><a href="#merlin">Merlin</a></b><i> Command and control framework (Golang)</i></li>
+            <li><b><a href="#metasploit-framework">Metasploit Framework</a></b><i> Command and control framework (Ruby)</i></li>
+            <li><b><a href="#pupy">Pupy</a></b><i> Command and control framework (Python)</i></li>
+            <li><b><a href="#brute-ratel">Brute Ratel</a></b><i> Command and control framework ($$$)</i></li>
             <li><b><a href="#nimplant">NimPlant</a></b><i> C2 implant written in Nim</i></li>
             <li><b><a href="#hoaxshell">Hoaxshell</a></b><i> PowerShell reverse shell</i></li>
         </ul>
@@ -273,12 +274,12 @@ Some of the tools may be specifically designed for red teaming, while others are
     <summary><b>Exfiltration</b> 6 tools</summary>
     <ul>
         <ul>
-	        <li><b><a href="#dnscat2">Dnscat2</a></b><i> C2 via DNS tunneling</i></li>
-	        <li><b><a href="#cloakify">Cloakify</a></b><i> Data transformation for exfiltration</i></li>
+            <li><b><a href="#dnscat2">Dnscat2</a></b><i> C2 via DNS tunneling</i></li>
+            <li><b><a href="#cloakify">Cloakify</a></b><i> Data transformation for exfiltration</i></li>
             <li><b><a href="#pyexfil">PyExfil</a></b><i> Data exfiltration PoC</i></li>
             <li><b><a href="#powershell-rat">Powershell RAT</a></b><i> Python based backdoor</i></li>
             <li><b><a href="#gd-thief">GD-Thief</a></b><i> Google drive exfiltration</i></li>
-            <li><b><a href="#goshs">goshs</a></b><i> Single-binary multi-protocol server for file transfer and exfiltration </i>
+            <li><b><a href="#goshs">goshs</a></b><i> Single-binary multi-protocol server for file transfer and exfiltration</i></li>
         </ul>
     </ul>
 </details>
@@ -287,14 +288,14 @@ Some of the tools may be specifically designed for red teaming, while others are
     <summary><b>Impact</b> 4 tools</summary>
     <ul>
         <ul>
-            <li><b><a href="#conti-pentester-guide-leak">Conti Pentester Guide Leak</a></b><i> Conti ransomware group affilate toolkit</i></li>
+            <li><b><a href="#conti-pentester-guide-leak">Conti Pentester Guide Leak</a></b><i> Conti ransomware group affiliate toolkit</i></li>
             <li><b><a href="#slowloris">SlowLoris</a></b><i> Simple denial of service</i></li>
             <li><b><a href="#usbkill">usbkill</a></b><i> Anti-forensic kill-switch</i></li>
             <li><b><a href="#keytap">Keytap</a></b><i> Get pressed keyboard keys from typing audio</i></li>
         </ul>
     </ul>
 </details>
-    
+
 Red Team Tips
 ====================
 
@@ -546,6 +547,8 @@ Copy-Item -Path "C:\tmp\" -Destination "\\<ip_running_responder>\c$"
 
 Reconnaissance
 ====================
+
+
 
 ### [🔙](#tool-list)[spiderfoot](https://github.com/smicallef/spiderfoot)
 
@@ -867,48 +870,6 @@ Shodan crawls public infrastructure and displays it in a searchable format. Usin
 
 ![image](https://user-images.githubusercontent.com/100603074/191689282-70f99fe9-aa08-4cd3-b881-764eface8546.png)
 
-### [🔙](#tool-list)[AORT](https://github.com/D3Ext/AORT)
-
-Tool for enumerating subdomains, enumerating DNS, WAF detection, WHOIS, port scan, wayback machine, email harvesting.
-
-**Install:** 
-
-```bash
-git clone https://github.com/D3Ext/AORT; cd AORT; pip3 install -r requirements.txt
-```
-
-**Usage:** 
-
-```python
-python3 AORT.py -d google.com
-```
-
-![image](https://user-images.githubusercontent.com/100603074/192070398-aae0217d-69c4-460b-ae4c-51b045551268.png)
-
-### [🔙](#tool-list)[spoofcheck](https://github.com/BishopFox/spoofcheck)
-
-A program that checks if a domain can be spoofed from. The program checks SPF and DMARC records for weak configurations that allow spoofing. Additionally it will alert if the domain has DMARC configuration that sends mail or HTTP requests on failed SPF/DKIM emails.
-
-Domains are spoofable if any of the following conditions are met:
-
-- Lack of an SPF or DMARC record
-- SPF record never specifies `~all` or `-all`
-- DMARC policy is set to `p=none` or is nonexistent
-
-**Install:**
-
-```bash
-git clone https://github.com/BishopFox/spoofcheck; cd spoofcheck; pip install -r requirements.txt
-```
-
-**Usage:** 
-
-```bash
-./spoofcheck.py [DOMAIN]
-```
-
-![image](https://user-images.githubusercontent.com/100603074/208209744-dfff6dd6-f53c-41a2-b3b7-bfc6bfb9b521.png)
-
 ### [🔙](#tool-list)[AWSBucketDump](https://github.com/jordanpotti/AWSBucketDump)
 
 AWSBucketDump is a tool to quickly enumerate AWS S3 buckets to look for interesting files. It's similar to a subdomain bruteforcer but is made specifically for S3 buckets and also has some extra features that allow you to grep for files, as well as download interesting files.
@@ -1206,6 +1167,8 @@ Full usage information can be found [here](https://github.com/sensepost/gowitnes
 Resource Development
 ====================
 
+
+
 ### [🔙](#tool-list)[remoteInjector](https://github.com/JohnWoodman/remoteinjector)
 
 Injects link to remote word template into word document.
@@ -1374,7 +1337,7 @@ go build Freeze.go
 
 ### [🔙](#tool-list)[WordSteal](https://github.com/0x09AL/WordSteal)
 
-This script will create a Microsoft Word Document with a remote image, allowing for the capture of NTML hashes from a remote victim endpoint.
+This script will create a Microsoft Word Document with a remote image, allowing for the capture of NTLM hashes from a remote victim endpoint.
 
 Microsoft Word has the ability to include images from remote locations, including a remote image hosted on an attacker controlled SMB server. This gives you the opportunity to listen for, and capture, NTLM hashes that are sent when an authenticated victim opens the Word document and renders the image. 
 
@@ -1493,6 +1456,8 @@ End Sub
 
 Initial Access
 ====================
+
+
 
 ### [🔙](#tool-list)[CredMaster](https://github.com/knavesec/CredMaster)
 
@@ -1779,6 +1744,8 @@ Once King Phisher has been installed please follow the [wiki page](https://githu
 Execution
 ====================
 
+
+
 ### [🔙](#tool-list)[Responder](https://github.com/SpiderLabs/Responder)
 
 Responder is a tool for poisoning the LLMNR and NBT-NS protocols on a network, to allow for credential capture and arbitrary code execution.
@@ -2055,7 +2022,6 @@ Rubeus.exe -h
 
 ![image](https://user-images.githubusercontent.com/100603074/208250015-674a6fee-95b7-4edf-bd59-fe459cd235ed.png)
 
-
 ### [🔙](#tool-list)[SharpUp](https://github.com/GhostPack/SharpUp)
 
 A nice tool for checking a victims endpoint for vulnerabilites relating to high integrity processes, groups, hijackable paths, etc.
@@ -2202,7 +2168,7 @@ python demiguise.py -k hello -c "notepad.exe" -p Outlook.Application -o test.hta
 
 *Image used from https://github.com/nccgroup/demiguise*
 
-## [🔙](#tool-list)[PowerZure](https://github.com/hausec/PowerZure)
+### [🔙](#tool-list)[PowerZure](https://github.com/hausec/PowerZure)
 
 PowerZure is a PowerShell project created to assess and exploit resources within Microsoft’s cloud platform, Azure. PowerZure was created out of the need for a framework that can both perform reconnaissance and exploitation of Azure, AzureAD, and the associated resources.
 
@@ -2230,9 +2196,10 @@ Get-AzureTarget
 
 *Image used from https://hakin9.org*
 
-
 Persistence
 ====================
+
+
 
 ### [🔙](#tool-list)[Impacket](https://github.com/fortra/impacket)
 
@@ -2421,6 +2388,8 @@ Full usage information can be found [here](https://github.com/nicocha30/ligolo-n
 
 Privilege Escalation
 ====================
+
+
 
 ### [🔙](#tool-list)[Crassus](https://github.com/vu-ls/Crassus)
 
@@ -2767,6 +2736,8 @@ Further information can be found here for:
 Defense Evasion
 ====================
 
+
+
 ### [🔙](#tool-list)[Invoke-Obfuscation](https://github.com/danielbohannon/Invoke-Obfuscation)
 
 A PowerShell v2.0+ compatible PowerShell command and script obfuscator. If a victim endpoint is able to execute PowerShell then this tool is great for creating heavily obfuscated scripts.
@@ -3056,6 +3027,8 @@ moonwalk finish
 Credential Access
 ====================
 
+
+
 ### [🔙](#tool-list)[Mimikatz](https://github.com/gentilkiwi/mimikatz)
 
 Great tool for gaining access to hashed and cleartext passwords on a victims endpoint. Once you have gained privileged access to a system, drop this tool to collect some creds.
@@ -3096,7 +3069,6 @@ You can install the standalone binary from [here](https://github.com/AlessandroZ
 ```
 
 ![image](https://user-images.githubusercontent.com/100603074/208253800-48f960db-d569-4d1a-b39f-d6c7643691e2.png)
-
 
 ### [🔙](#tool-list)[hashcat](https://github.com/hashcat/hashcat)
 
@@ -3367,7 +3339,7 @@ Open up the project .sln, choose "release", and build.
 
 DPAPI (Data Protection Application Programming Interface) provides a set of APIs to encrypt and decrypt data where a user password is typically used to set the 'master key' (in a user scenario). So to leverage DPAPI to gain access to certain data (Chrome Cookies/Login Data, the Windows Credential Manager/Vault etc) we just need access to a password.
 
-dploot is Python rewrite of SharpDPAPI written un C# by Harmj0y, which is itself a port of DPAPI from Mimikatz by gentilkiwi. It implements all the DPAPI logic of these tools, but this time it is usable with a python interpreter and from a Linux environment.
+dploot is Python rewrite of SharpDPAPI written in C# by Harmj0y, which is itself a port of DPAPI from Mimikatz by gentilkiwi. It implements all the DPAPI logic of these tools, but this time it is usable with a python interpreter and from a Linux environment.
 
 [Blog - Operational Guidance for Offensive User DPAPI Abuse](https://posts.specterops.io/operational-guidance-for-offensive-user-dpapi-abuse-1fb7fac8b107)
 
@@ -3391,7 +3363,7 @@ make
 # Loot decrypted machine private key files as a Windows local administrator 
 dploot machinecertificates -d waza.local -u Administrator -p 'Password!123' 192.168.56.14 -quiet
 
-# Loot the DPAPI backup key as a Windows Domain Administrator (Will allow attacker to loot and decrypt any DPAPI protected password realted to a domain user)
+# Loot the DPAPI backup key as a Windows Domain Administrator (Will allow attacker to loot and decrypt any DPAPI protected password related to a domain user)
 dploot backupkey -d waza.local -u Administrator -p 'Password!123' 192.168.56.112 -quiet
 
 # Leverage the DPAPI backup key `key.pvk` to loot any user secrets stored on Windows domain joined endpoints
@@ -3400,6 +3372,8 @@ dploot certificates -d waza.local -u Administrator -p 'Password!123' 192.168.56.
 
 Discovery
 ====================
+
+
 
 ### [🔙](#tool-list)[PCredz](https://github.com/lgandx/PCredz)
 
@@ -3632,6 +3606,8 @@ Nice [blog post](https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog
 Lateral Movement
 ====================
 
+
+
 ### [🔙](#tool-list)[crackmapexec](https://github.com/Porchetta-Industries/CrackMapExec)
 
 This is a great tool for pivoting in a Windows/Active Directory environment using credential pairs (username:password, username:hash). It also offered other features including enumerating logged on users and spidering SMB shares to executing psexec style attacks, auto-injecting Mimikatz/Shellcode/DLL’s into memory using Powershell, dumping the NTDS.dit and more.
@@ -3858,7 +3834,7 @@ Start-Process "shell-name.exe"`
 
 ![image](https://user-images.githubusercontent.com/100603074/193452305-91b769a7-96c4-43d3-b3e2-6e31b3afec27.png)
 
-### [🔙](#tool-list)Forwarding Ports	
+### [🔙](#tool-list)Forwarding Ports
 
 Sometimes, after gaining access to an endpoint there are local ports. Making these internal ports external routable can help for lateral movement to other services on the host.
 
@@ -3955,6 +3931,8 @@ sudo python3 -m pip install coercer
 Collection
 ====================
 
+
+
 ### [🔙](#tool-list)[BloodHound](https://github.com/BloodHoundAD/BloodHound)
 
 An application used to visualize active directory environments. A quick way to visualise attack paths and understand victims' active directory properties.
@@ -4034,6 +4012,8 @@ Full usage information [here](https://github.com/lefayjey/linWinPwn#usage).
 
 Command and Control
 ====================
+
+
 
 ### [🔙](#tool-list)[Living Off Trusted Sites Project](https://lots-project.com/)
 
@@ -4424,6 +4404,8 @@ Full usage documentation [here](https://github.com/t3l3machus/hoaxshell#usage).
 Exfiltration
 ====================
 
+
+
 ### [🔙](#tool-list)[Dnscat2](https://github.com/iagox86/dnscat2)
 
 A tool for establishing C2 connections via DNS, even if the attacker and victim machines are behind a firewall / network address translation (NAT).
@@ -4646,7 +4628,7 @@ Nice [blog post](https://antman1p-30185.medium.com/youre-a-gd-thief-1e02358fd557
 
 goshs is a single-binary file server for red teamers, replacing `python3 -m http.server` 
 with HTTP/S, WebDAV, SFTP, SMB, NTLM hash capture, DNS/SMTP OOB callbacks, 
-authentication, and share links — all from one command.
+authentication, and share links, all from one command.
 
 **Install:**
 
@@ -4674,8 +4656,12 @@ goshs -dns -dns-ip 10.10.10.10 -smtp -smtp-domain redteam.local
 
 *Image used from https://github.com/patrickhener/goshs*
 
+*Added by [@patrickhener](https://github.com/patrickhener)*
+
 Impact
 ====================
+
+
 
 ### [🔙](#tool-list)[Conti Pentester Guide Leak](https://github.com/ForbiddenProgrammer/conti-pentester-guide-leak)
 
@@ -4683,7 +4669,7 @@ Conti is a ransomware group that is known for targeting large organizations and 
 
 Conti has been responsible for a number of high-profile ransomware attacks, including ones against the computer systems of the City of Pensacola, Florida, and the computer systems of the Irish health service. 
 
-The [Conti Pentester Guide Leak - Repository](https://github.com/ForbiddenProgrammer/conti-pentester-guide-leak) contains leaked pentesting materials given to Conti ransomware group affilates.
+The [Conti Pentester Guide Leak - Repository](https://github.com/ForbiddenProgrammer/conti-pentester-guide-leak) contains leaked pentesting materials given to Conti ransomware group affiliates.
 
 Topics include:
 

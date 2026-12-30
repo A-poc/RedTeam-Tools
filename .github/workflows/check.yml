@@ -1,0 +1,23 @@
+name: Check pull request
+on:
+  pull_request:
+permissions: {}
+jobs:
+  check:
+    if: github.repository_owner == 'A-poc'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - run: python3 scripts/listkit.py check
+      - name: README.md is generated
+        run: |
+          if ! git diff --quiet HEAD^1 HEAD -- README.md; then
+            echo '::error::The README is built automatically, so please edit the file in tools/ instead or use the form.'
+            exit 1
+          fi
