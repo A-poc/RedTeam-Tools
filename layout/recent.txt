@@ -1,3 +1,4 @@
+conpass https://github.com/login-securite/conpass
 goshs https://github.com/patrickhener/goshs
 spiderfoot https://github.com/smicallef/spiderfoot
 remoteinjector https://github.com/JohnWoodman/remoteinjector

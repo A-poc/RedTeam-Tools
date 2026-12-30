@@ -10,7 +10,7 @@ Some of the tools may be specifically designed for red teaming, while others are
 
 > 🔗 If you are a Blue Teamer, check out [BlueTeam-Tools](https://github.com/A-poc/BlueTeam-Tools)
 
-> 🆕 Recently added: [goshs](#goshs) · [spiderfoot](#spiderfoot) · [remoteInjector](#remoteinjector) · [CredMaster](#credmaster) · [Crassus](#crassus)
+> 🆕 Recently added: [conpass](#conpass) · [goshs](#goshs) · [spiderfoot](#spiderfoot) · [remoteInjector](#remoteinjector) · [CredMaster](#credmaster)
 
 > ➕ Know a good tool? [Suggest it here](../../issues/new?template=add-tool.yml)
 
@@ -104,7 +104,7 @@ Some of the tools may be specifically designed for red teaming, while others are
 </details>
 
 <details open>
-    <summary><b>Initial Access</b> 10 tools</summary>
+    <summary><b>Initial Access</b> 11 tools</summary>
     <ul>
         <ul>
             <li><b><a href="#credmaster">CredMaster</a></b><i> CredKing password spraying tool</i></li>
@@ -117,6 +117,7 @@ Some of the tools may be specifically designed for red teaming, while others are
             <li><b><a href="#hydra">Hydra</a></b><i> Brute force tool</i></li>
             <li><b><a href="#squarephish">SquarePhish</a></b><i> OAuth/QR code phishing framework</i></li>
             <li><b><a href="#king-phisher">King Phisher</a></b><i> Phishing campaign framework</i></li>
+            <li><b><a href="#conpass">conpass</a></b><i> Continuous Active Directory password spraying without locking accounts out</i></li>
         </ul>
     </ul>
 </details>
@@ -1740,6 +1741,37 @@ sudo bash ./install.sh
 Once King Phisher has been installed please follow the [wiki page](https://github.com/rsmusllp/king-phisher/wiki/Getting-Started) to setup SSH, Database config, SMTP server etc.
 
 ![image](https://user-images.githubusercontent.com/100603074/208217377-a6d36613-4ffe-486d-a630-99ed1bb7ed2d.png)
+
+### [🔙](#tool-list)[conpass](https://github.com/login-securite/conpass)
+
+Conpass runs continuous password spraying against Active Directory at the fastest rate the password policy allows, without locking accounts out. 
+
+It reads each user's effective password policy and bad password counter on the PDC Emulator, then tries a password for a user only when it is safe to do so, which keeps the lockout counter from tripping. 
+
+Passwords can be added to the wordlist while it runs, and every attempt is saved to a database so an interrupted session resumes where it stopped. It reports valid credentials, previous passwords and NTLM grace period hits, and skips accounts it cannot spray safely.
+
+**Install:**
+
+```bash
+pipx install conpass
+```
+
+**Usage:**
+
+```bash
+# Spray a wordlist against every enabled user in the domain
+conpass -d hackn.lab -u pixis -p 'P4ssw0rd' -P passwords.txt
+
+# Only show the policies and users, spray nothing
+conpass -d hackn.lab --disable-spray
+
+# Display the credentials already found for a domain
+conpass -d hackn.lab --show
+```
+
+![image](https://github.com/user-attachments/assets/6ac34ea2-7b86-4c4e-82a6-c37aa47c0d66)
+
+*Image used from https://en.hackndo.com/password-spraying-lockout/*
 
 Execution
 ====================
